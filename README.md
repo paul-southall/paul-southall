@@ -1,28 +1,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="github-header-dark.png">
-  <img alt="Paul Southall. I build real systems. I share what actually works. AI adoption consultant, Sydney." src="github-header-image.png">
+  <img alt="Paul Southall. Technology and AI Executive. Executive operator, still on the tools. Sydney." src="github-header-image.png">
 </picture>
 
 ---
 
 ### About Me
 
-AI adoption consultant in Sydney. Engineering leader. Operator.
+**Technology & AI Executive. Executive operator, still on the tools.**
 
-I lead a globally distributed team of ~175 engineers and architecture building high-performance platforms in fintech and trading where uptime and performance is non-negotiable.
+I've built technology from zero to one and from one to global scale.
 
-AI-native decision making sits at the core of how I operate - keeping people risk, delivery health and compliance exposure in front of me, not behind me.
+As Global Head of Architecture & Engineering at FDJ, I lead a globally distributed team of ~175, operating platforms where uptime and performance are non-negotiable in a high-throughput, low-latency trading environment.
 
-I work forward deployed: embedded with the team that has the problem, building the AI system inside their real workflow, data and controls, then staying until it runs in production and they own it. No slide decks handed over the fence.
+AI-native decision making sits at the core of how I operate: keeping people risk, delivery health and compliance exposure in front of me, not behind me.
 
-- **Discover in the work:** sit with the people doing the job, find where the hours and the risk actually go.
-- **Build in their stack:** their repos, their backlog, their identity provider and their compliance rules from day one.
-- **Prove it with numbers:** measure before and after, including what the AI costs per change.
-- **Hand over a system, not a demo:** runbooks, guardrails and a team that can run it without me.
+Where most engineering leaders are experimenting with AI, I'm operating with it. The systems below are the evidence: I built them and I run them.
 
-I build real systems. I share what actually works.
-
-Currently **Global Head of Architecture & Engineering at FDJ**.
+- **Technology linked to commercial outcomes:** every decision traced to cost, speed and risk.
+- **Agents governed like a regulated team:** clear roles, risk-tiered approvals, evidence for every decision.
+- **Still on the tools:** I build what I ask my teams to adopt, so I know what it costs and where it breaks.
 
 [![LinkedIn](https://img.shields.io/badge/-Paul%20Southall-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/pauliosouthall/)
 
@@ -30,7 +27,7 @@ Currently **Global Head of Architecture & Engineering at FDJ**.
 
 ### AI Systems I've Built
 
-Built forward deployed: inside the real workflow each one serves.
+Built and run by me, inside the real workflow each one serves.
 
 
 | System | What it does | Impact |
